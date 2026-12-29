@@ -51,5 +51,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - USB Mass Storage targets must be a separate FAT/exFAT volume with `documents/` and `system/`; automatic detection also requires the Kindle marker in `system/version.txt`, so a disk of the Mac or an ordinary USB stick is never filled or cleaned by mistake.
 - Over MTP, only files directly in the Kindle root are counted or deleted (root listing via `LIBMTP_FILES_AND_FOLDERS_ROOT`), and cleanup only matches the exact `FILLER_NNN.dat` names written by KindleFill.
 
-[Unreleased]: https://github.com/Jo-ReverseLab/kindle-storage-filler/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Jo-ReverseLab/kindle-storage-filler/releases/tag/v0.1.0
+[Unreleased]: https://github.com/johannesduman/kindle-storage-filler/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/johannesduman/kindle-storage-filler/releases/tag/v0.1.0

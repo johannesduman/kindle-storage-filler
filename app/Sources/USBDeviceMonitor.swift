@@ -2,7 +2,7 @@
 // Never opens a USB interface or MTP session (important for Colorsoft USB stability),
 // and distinguishes MTP Kindles from USB Mass Storage (UMS) Kindles mounted under /Volumes/.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import Darwin
 import Foundation

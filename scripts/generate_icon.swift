@@ -2,7 +2,7 @@
 // generate_icon.swift - Renders a crisp macOS AppIcon.icns programmatically at
 // build time using CoreGraphics + ImageIO (zero binary assets in git, no iconutil quirks).
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import CoreGraphics
 import Foundation

@@ -1,7 +1,7 @@
 /* test_kindle_common.c - Unit tests for shared pure-C logic in kindle_common.h.
  *
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 Jo-ReverseLab
+ * Copyright (c) 2026 Johannes Duman
  */
 #include <assert.h>
 #include <stdio.h>

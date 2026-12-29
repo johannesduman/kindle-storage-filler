@@ -6,7 +6,7 @@
  * Kindle volume and never a disk of the Mac.
  *
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 Jo-ReverseLab
+ * Copyright (c) 2026 Johannes Duman
  */
 #ifndef KINDLE_UMS_H
 #define KINDLE_UMS_H

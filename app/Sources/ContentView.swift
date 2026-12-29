@@ -2,7 +2,7 @@
 // Features a resizable split layout between the active mode pane (including the
 // expandable file explorer in Clean Up / Inspect) and the Activity Log.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import AppKit
 import SwiftUI

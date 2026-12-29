@@ -1,6 +1,6 @@
 // KindleFillApp.swift - SwiftUI macOS application entry point.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import AppKit
 import SwiftUI

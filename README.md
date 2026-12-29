@@ -2,8 +2,8 @@
 
 Native macOS GUI app and CLI tools to fill Kindle storage down to ~80 MB free before jailbreaking — preventing automatic over-the-air (OTA) firmware updates — and cleanly remove filler files afterward. Works with both **MTP** Kindles (such as the Kindle Colorsoft) and **USB Mass Storage** Kindles (such as the Paperwhite 11th generation).
 
-[![Build](https://github.com/Jo-ReverseLab/kindle-storage-filler/actions/workflows/build.yml/badge.svg)](https://github.com/Jo-ReverseLab/kindle-storage-filler/actions/workflows/build.yml)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Jo-ReverseLab/kindle-storage-filler/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Jo-ReverseLab/kindle-storage-filler)
+[![Build](https://github.com/johannesduman/kindle-storage-filler/actions/workflows/build.yml/badge.svg)](https://github.com/johannesduman/kindle-storage-filler/actions/workflows/build.yml)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/johannesduman/kindle-storage-filler/badge)](https://securityscorecards.dev/viewer/?uri=github.com/johannesduman/kindle-storage-filler)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Platform: macOS 13+](https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey)
 
@@ -73,7 +73,7 @@ More detail: [docs/how-it-works.md](docs/how-it-works.md).
 ## Quick Start
 
 ```bash
-git clone https://github.com/Jo-ReverseLab/kindle-storage-filler.git
+git clone https://github.com/johannesduman/kindle-storage-filler.git
 cd kindle-storage-filler
 
 # Build KindleFill.app and the bundled C helpers
@@ -198,10 +198,10 @@ Every session is also logged to `~/Library/Logs/KindleFill/kindlefill.log`. Some
 
 ## Contributing
 
-Bug reports and pull requests are welcome. Please read the [contributing guide](https://github.com/Jo-ReverseLab/.github/blob/main/CONTRIBUTING.md) first, and report security issues privately as described in the [security policy](SECURITY.md).
+Bug reports and pull requests are welcome. Please read the [contributing guide](https://github.com/johannesduman/.github/blob/main/CONTRIBUTING.md) first, and report security issues privately as described in the [security policy](SECURITY.md).
 
 ## License
 
-[MIT](LICENSE) © 2026 Jo-ReverseLab
+[MIT](LICENSE) © 2026 Johannes Duman
 
 Not affiliated with or endorsed by Amazon. Kindle, Kindle Paperwhite, and Kindle Colorsoft are trademarks of Amazon.com, Inc. or its affiliates.

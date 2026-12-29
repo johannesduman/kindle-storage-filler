@@ -12,7 +12,7 @@
  *   ./kindleclean [--dry-run|-n] [--mount <path> | --mtp] [--machine-output|-m]
  *
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 Jo-ReverseLab
+ * Copyright (c) 2026 Johannes Duman
  */
 #include <libmtp.h>
 #include <signal.h>
