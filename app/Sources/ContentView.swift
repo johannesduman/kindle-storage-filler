@@ -136,7 +136,7 @@ struct ContentView: View {
         HStack(spacing: 8) {
           Text("KindleFill")
             .font(.title3.weight(.semibold))
-          Text("v0.1.0")
+          Text("v0.2.0")
             .font(.caption.monospaced())
             .padding(.horizontal, 6)
             .padding(.vertical, 2)

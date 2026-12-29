@@ -17,7 +17,7 @@
 #include <string.h>
 #include <unistd.h>
 
-#define KINDLEFILL_VERSION "0.1.0"
+#define KINDLEFILL_VERSION "0.2.0"
 #define KF_BYTES_PER_MIB   1048576ULL
 #define KF_DEFAULT_TARGET_MB 80LL
 #define KF_DEFAULT_CHUNK_MB  512LL
