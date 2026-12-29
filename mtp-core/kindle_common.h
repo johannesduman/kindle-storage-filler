@@ -1,7 +1,7 @@
 /* kindle_common.h - Shared pure-C helpers for the Kindle tools (MTP and USB Mass Storage).
  *
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 Jo-ReverseLab
+ * Copyright (c) 2026 Johannes Duman
  */
 #ifndef KINDLE_COMMON_H
 #define KINDLE_COMMON_H

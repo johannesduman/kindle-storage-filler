@@ -2,7 +2,7 @@
 // Storage) and streams their structured EVENT: lines and stderr output back to
 // the GUI.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import Foundation
 

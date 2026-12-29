@@ -1,7 +1,7 @@
 /* kindle_mtp.h - Shared libmtp helpers for the Kindle tools.
  *
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2026 Jo-ReverseLab
+ * Copyright (c) 2026 Johannes Duman
  */
 #ifndef KINDLE_MTP_H
 #define KINDLE_MTP_H

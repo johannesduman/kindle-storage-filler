@@ -3,7 +3,7 @@
 // post-session replug tracking for MTP Kindles, conflicting-app checks, sleep
 // inhibition, completion alerts, and helper process execution.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import AppKit
 import Foundation

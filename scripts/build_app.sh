@@ -3,7 +3,7 @@
 # Stages and signs in /tmp to avoid iCloud Drive (fileproviderd) xattr detritus
 # when the repository lives inside ~/Documents or ~/Desktop.
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Jo-ReverseLab
+# Copyright (c) 2026 Johannes Duman
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"

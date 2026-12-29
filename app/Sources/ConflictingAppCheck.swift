@@ -1,7 +1,7 @@
 // ConflictingAppCheck.swift - Detects running macOS apps known to claim MTP
 // devices exclusively (OpenMTP, Android File Transfer, etc.).
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import AppKit
 import Foundation

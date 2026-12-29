@@ -1,7 +1,7 @@
 // SleepInhibitor.swift - Prevents macOS idle sleep during long Kindle transfers
 // (native IOKit equivalent of `caffeinate -i`).
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import Foundation
 import IOKit.pwr_mgt

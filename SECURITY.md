@@ -8,7 +8,7 @@ Only the latest release receives security fixes.
 
 Please **do not** open a public issue for security problems.
 
-Instead, use the **"Report a vulnerability"** button in the [Security tab](https://github.com/Jo-ReverseLab/kindle-storage-filler/security) of this repository. This sends a private report that only the maintainer can see.
+Instead, use the **"Report a vulnerability"** button in the [Security tab](https://github.com/johannesduman/kindle-storage-filler/security) of this repository. This sends a private report that only the maintainer can see.
 
 Helpful details:
 - KindleFill version, macOS version and Kindle model

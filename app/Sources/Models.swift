@@ -1,6 +1,6 @@
 // Models.swift - Core types and structured event parser for KindleFill GUI.
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import Foundation
 

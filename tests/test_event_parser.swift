@@ -1,6 +1,6 @@
 // test_event_parser.swift - Unit tests for WorkerEventParser (Swift <-> C protocol).
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jo-ReverseLab
+// Copyright (c) 2026 Johannes Duman
 
 import Foundation
 
