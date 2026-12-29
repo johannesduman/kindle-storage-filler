@@ -60,11 +60,20 @@ More detail: [docs/how-it-works.md](docs/how-it-works.md).
 - **Safe post-jailbreak cleanup** — preview (dry run) or delete the `FILLER_NNN.dat` files written by KindleFill and downloaded, not yet installed update packages (`update*.bin` / `.partial`) in the Kindle root. Other files, such as `FILLER_notes.txt`, are left alone. The installed firmware is never changed or downgraded.
 - **Standalone CLI tools** — `kindlefill`, `kindleclean`, and `kindlels` also work directly from Terminal.
 
-## Requirements
+## Download
+
+[Releases](https://github.com/johannesduman/kindle-storage-filler/releases) after 0.1.0 contain a disk image with `KindleFill.app` for Apple Silicon and Intel. It includes `libmtp`, so you need neither Homebrew nor Xcode. Open it and drag **KindleFill** into **Applications**.
+
+The app is not notarized by Apple, so macOS blocks the first start:
+
+- **macOS 15 or later:** open KindleFill, then **System Settings → Privacy & Security** → **Open Anyway**.
+- **macOS 13–14:** right-click KindleFill → **Open** → **Open**.
+
+## Build requirements
 
 - **macOS 13.0 (Ventura) or newer** (Apple Silicon or Intel)
 - **Xcode Command Line Tools** (`xcode-select --install`)
-- **`libmtp` via [Homebrew](https://brew.sh)**. The helpers link against it when they are built and load it at run time, also for USB Mass Storage Kindles, so keep it installed:
+- **`libmtp` via [Homebrew](https://brew.sh)**. The helpers link against it when they are built and load it at run time, also for USB Mass Storage Kindles, so keep it installed. `make dmg` builds its own copy and does not need it:
   ```bash
   brew install libmtp   # or: brew bundle (uses the included Brewfile)
   ```
