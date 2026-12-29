@@ -26,10 +26,12 @@ BREW_PREFIX="$(brew --prefix 2>/dev/null || true)"
 LIBMTP_PREFIX="$(brew --prefix libmtp 2>/dev/null || echo "$BREW_PREFIX")"
 ARCHS=("$(uname -m)")
 RPATH=()
+TOOLS_DIR="$BUILD_DIR"
 if [[ -n "${KINDLEFILL_DEPS:-}" ]]; then
   LIBMTP_PREFIX="$KINDLEFILL_DEPS"
   BREW_PREFIX="$KINDLEFILL_DEPS"
   ARCHS=(arm64 x86_64)
+  TOOLS_DIR="$STAGE_DIR" # these find libmtp only inside the app, keep build/ for the standalone tools
   RPATH=(-Wl,-rpath,@executable_path/../Frameworks)
   export MACOSX_DEPLOYMENT_TARGET=13.0
 fi
@@ -45,14 +47,14 @@ echo "==> Building C helpers..."
 for tool in kindlefill kindleclean kindlels; do
   cc -O2 -std=c11 -Wall -Wextra -Werror "${ARCH_FLAGS[@]}" ${RPATH[@]+"${RPATH[@]}"} \
     "$ROOT_DIR/mtp-core/$tool.c" \
-    -o "$BUILD_DIR/$tool" \
+    -o "$TOOLS_DIR/$tool" \
     -I"$LIBMTP_PREFIX/include" \
     -I"$BREW_PREFIX/include" \
     -I"$BREW_PREFIX/include/libmtp" \
     -L"$LIBMTP_PREFIX/lib" \
     -L"$BREW_PREFIX/lib" \
     -lmtp
-  cp "$BUILD_DIR/$tool" "$HELPERS_DIR/$tool"
+  cp "$TOOLS_DIR/$tool" "$HELPERS_DIR/$tool"
 done
 
 echo "==> Generating macOS app icon..."
