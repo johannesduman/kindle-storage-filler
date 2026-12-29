@@ -12,13 +12,14 @@ TOOLS := kindlefill kindleclean kindlels
 SWIFT_SOURCES := app/Sources tests/test_event_parser.swift
 BUILD_DIR := build
 
-.PHONY: all cli app test audit format lint clean help
+.PHONY: all cli app dmg test audit format lint clean help
 
 all: app
 
 help:
 	@echo "Targets:"
 	@echo "  make app    - Build CLI tools and macOS KindleFill.app (default)"
+	@echo "  make dmg    - Build a universal app with libmtp included, packed as dist/KindleFill-<version>.dmg"
 	@echo "  make cli    - Build only the C CLI tools in build/"
 	@echo "  make test   - Compile and run pure-C unit tests + CLI smoke tests"
 	@echo "  make audit  - Run privacy, secret, and repo hygiene audit"
@@ -34,6 +35,9 @@ $(BUILD_DIR)/%: mtp-core/%.c mtp-core/kindle_common.h mtp-core/kindle_mtp.h mtp-
 
 app:
 	@bash scripts/build_app.sh
+
+dmg:
+	@bash scripts/build_dmg.sh
 
 test: cli
 	@mkdir -p $(BUILD_DIR)/.module-cache

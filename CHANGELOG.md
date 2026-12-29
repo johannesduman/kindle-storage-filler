@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Ready-to-use disk image (`make dmg`) for Apple Silicon and Intel with `libmtp` and `libusb` included. A release workflow builds it for every version tag.
 - OpenSSF Scorecard workflow and badge, and a project `SECURITY.md`.
 
 ### Changed
